@@ -21,6 +21,7 @@
 
 I'm a **full-stack developer** who lives where **design meets code**. I build web and mobile products with **React, Next.js and React Native**, backed by APIs in **ASP.NET / C#** and **Node.js**.
 
+- 🕯️ Latest release: **[The Darkness Hour](https://github.com/arley-chock/the-darkness-hour)**, a horror visual novel made with Ren'Py
 - 🎨 Turning ideas from Figma into polished, responsive interfaces
 - ⚛️ Frontend with React, Next.js, Svelte and Vue
 - 🧩 Backend with ASP.NET, Node.js/Express, Prisma and SQL databases
@@ -52,6 +53,38 @@ I'm a **full-stack developer** who lives where **design meets code**. I build we
 </table>
 
 ## 🚀 Featured projects
+
+<a href="https://github.com/arley-chock/the-darkness-hour">
+  <img src="https://raw.githubusercontent.com/arley-chock/the-darkness-hour/HEAD/docs/img/banner.jpg" width="100%" alt="The Darkness Hour — Harrison, Michigan, 1990" />
+</a>
+
+<img src="assets/icons/the-darkness-hour.svg" width="120" align="left" alt="The Darkness Hour icon" />
+
+### [The Darkness Hour](https://github.com/arley-chock/the-darkness-hour)
+
+**Supernatural horror visual novel made with Ren'Py 8.** Harrison, Michigan, 1990: five teens in detention, a Latin letter that burns by itself and the thing sleeping in Budd Lake.
+
+<br clear="left" />
+
+<p>
+  <a href="https://the-darkness-hour-web.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6%20Play%20in%20the%20browser-D03A2F?style=for-the-badge" alt="Play in the browser" /></a>
+  <img src="https://img.shields.io/badge/Ren%27Py%208.6-161B22?style=for-the-badge" alt="Ren'Py 8.6" />
+  <img src="https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" />
+  <img src="https://img.shields.io/badge/Language-PT--BR-161B22?style=for-the-badge&labelColor=161B22&color=30363D" alt="Language: Brazilian Portuguese" />
+  <img src="https://img.shields.io/badge/Playtime-1h30%E2%80%932h-161B22?style=for-the-badge&labelColor=161B22&color=30363D" alt="Playtime: 1h30 to 2h" />
+</p>
+
+🎭&nbsp;Five&nbsp;playable&nbsp;protagonists &nbsp;·&nbsp; 🪙&nbsp;Skill&nbsp;checks&nbsp;with&nbsp;Roman&nbsp;coins &nbsp;·&nbsp; ⚔️&nbsp;Turn-based&nbsp;combat &nbsp;·&nbsp; 🗺️&nbsp;Clickable&nbsp;map&nbsp;of&nbsp;Harrison &nbsp;·&nbsp; 🌒&nbsp;Three&nbsp;endings
+
+<table align="center">
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/arley-chock/the-darkness-hour/HEAD/docs/img/escolha.jpg" width="250" alt="Choosing a protagonist among the five teens from detention" /><br /><sub><b>Pick your protagonist</b></sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/arley-chock/the-darkness-hour/HEAD/docs/img/mapa.jpg" width="250" alt="Clickable night map of Harrison" /><br /><sub><b>Explore Harrison</b></sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/arley-chock/the-darkness-hour/HEAD/docs/img/combate.jpg" width="250" alt="Turn-based combat against the Dark Whisperers" /><br /><sub><b>Fight what hides in the dark</b></sub></td>
+  </tr>
+</table>
+
+### More projects
 
 | Project | What it is | Built with | Demo |
 | :-- | :-- | :-- | :--: |
