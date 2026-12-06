@@ -1,85 +1,86 @@
-[![SVG Banners](https://svg-banners.vercel.app/api?type=luminance&text1=Welcome&theme=dark&fontSize=60&width=800&height=400)](https://github.com/Akshay090/svg-banners)
+<div align="center">
 
+<img src="assets/header.svg" width="100%" alt="Hi, I'm Arley — Full-Stack Developer · Design & Code" />
 
-<br clear="both">
+<a href="https://github.com/arley-chock">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=620&height=44&lines=Full-stack+developer+who+loves+design;React+%C2%B7+Next.js+%C2%B7+React+Native;ASP.NET+%26+C%23+on+the+backend;Always+learning%2C+always+building" alt="Typing animation: full-stack developer who loves design" />
+</a>
 
+<p>
+  <a href="https://itsarley.vercel.app"><img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjJEM0VFIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiLz48cGF0aCBkPSJNMTIgMmExNC41IDE0LjUgMCAwIDAgMCAyMCAxNC41IDE0LjUgMCAwIDAgMC0yMCIvPjxwYXRoIGQ9Ik0yIDEyaDIwIi8%2BPC9zdmc%2B" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/arley-do-nascimento-vinagre"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzBBNjZDMiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMSAxIDAtNC4xMjUgMi4wNjIgMi4wNjIgMCAwIDEgMCA0LjEyNXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn" /></a>
+  <a href="https://www.twitch.tv/choquitobolado"><img src="https://img.shields.io/badge/Twitch-161B22?style=for-the-badge&logo=twitch&logoColor=9146FF" alt="Twitch" /></a>
+  <a href="https://www.instagram.com/ar.ley_cb"><img src="https://img.shields.io/badge/Instagram-161B22?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
+</p>
 
-###
+</div>
 
-<h4 align="left">
-  👋 Welcome to my GitHub!<br>
-  Here you’ll find projects where I explore my passion for design and development, working with React, Next.js, React Native, and ASP.NET.<br>
-  I’m always learning, building, and sharing ideas — feel free to explore my repositories and connect! 🚀
-</h4>
+## 🧑‍💻 About me
 
----
+<img src="assets/avatar.png" width="210" align="right" alt="Pixel-art avatar of Arley" />
 
-## 📳 Social
+I'm a **full-stack developer** who lives where **design meets code**. I build web and mobile products with **React, Next.js and React Native**, backed by APIs in **ASP.NET / C#** and **Node.js**.
+
+- 🎨 Turning ideas from Figma into polished, responsive interfaces
+- ⚛️ Frontend with React, Next.js, Svelte and Vue
+- 🧩 Backend with ASP.NET, Node.js/Express, Prisma and SQL databases
+- 🌱 Always learning, building and sharing what I find
+- 🎮 Sometimes live on Twitch as **choquitobolado**
+- 🌐 More about me at **[itsarley.vercel.app](https://itsarley.vercel.app)**
+
+<br clear="right" />
+
+## 🛠️ Tech stack
+
+<table align="center">
+  <tr>
+    <td align="center" width="140"><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,vue,svelte,ts,js,html,css,sass,tailwind,vite&theme=dark" height="40" alt="React, Next.js, Vue, Svelte, TypeScript, JavaScript, HTML, CSS, Sass, Tailwind, Vite" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=dotnet,cs,nodejs,express,python,prisma&theme=dark" height="40" alt=".NET, C#, Node.js, Express, Python, Prisma" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Databases</b></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,supabase&theme=dark" height="40" alt="PostgreSQL, MySQL, Supabase" /> <img src="assets/icons/oracle.svg" height="40" alt="Oracle" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Cloud &amp; tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=aws,docker,vercel,git,github,figma&theme=dark" height="40" alt="AWS, Docker, Vercel, Git, GitHub, Figma" /></td>
+  </tr>
+</table>
+
+## 🚀 Featured projects
+
+| Project | What it is | Built with | Demo |
+| :-- | :-- | :-- | :--: |
+| **[WorkLab](https://github.com/arley-chock/A3worklab)** | Booking system for corporate spaces and resources, with real-time updates and WhatsApp/SMS notifications | `Next.js` `Supabase` `Twilio` | [Live&nbsp;↗](https://a3worklabmodelos.vercel.app) |
+| **[GameStore&nbsp;Digital](https://github.com/arley-chock/Gamestore-EntregaP1A3)** | Digital game store with a retro look inspired by 80s and 90s classics | `React` `Node.js` `Express` | — |
+| **[meuappjapones](https://github.com/arley-chock/meuappjapones)** | App for learning Japanese | `SvelteKit` `Tailwind` | [Live&nbsp;↗](https://meuappjapones.vercel.app) |
+| **[FSW&nbsp;Trips](https://github.com/arley-chock/fsw-trips)** | Travel and hotel booking platform built during Full Stack Week | `Next.js` `Prisma` `Stripe` | [Live&nbsp;↗](https://fsw-trips-eta.vercel.app) |
+
+## 📊 GitHub stats
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/arley-do-nascimento-vinagre" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo" />
-  </a>
-  <a href="https://www.twitch.tv/choquitobolado" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitch/default.svg" width="52" height="40" alt="twitch logo" />
-  </a>
-  <a href="https://www.instagram.com/ar.ley_cb" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo" />
-  </a>
+  <img src="https://raw.githubusercontent.com/arley-chock/arley-chock/output/stats.svg" height="170" alt="Arley's GitHub stats" />
+  <img src="https://raw.githubusercontent.com/arley-chock/arley-chock/output/top-langs.svg" height="170" alt="Most used languages" />
+  <br />
+  <img src="https://streak-stats.demolab.com?user=arley-chock&mode=weekly&background=0D1117&border=30363D&stroke=30363D&ring=A78BFA&fire=22D3EE&currStreakNum=FFFFFF&currStreakLabel=22D3EE&sideNums=A78BFA&sideLabels=C9D1D9&dates=8B949E&border_radius=12" height="170" alt="Weekly contribution streak" />
 </div>
 
----
-
-## 💻 Technologies I've worked with
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=react" height="56" alt="react logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" height="56" alt="aws logo" />
-  <img src="https://cdn.simpleicons.org/dotnet/512BD4" height="56" alt="dot-net logo" />
-  <img src="https://cdn.simpleicons.org/docker/2496ED" height="56" alt="docker logo" />
-  <img src="https://cdn.simpleicons.org/figma/F24E1E" height="56" alt="figma logo" />
-  <img src="https://cdn.simpleicons.org/git/F05032" height="56" alt="git logo" />
-  <img src="https://cdn.simpleicons.org/html5/E34F26" height="56" alt="html5 logo" />
-  <img src="https://cdn.simpleicons.org/javascript/F7DF1E" height="56" alt="javascript logo" />
-  <img src="https://cdn.simpleicons.org/postgresql/4169E1" height="56" alt="postgresql logo" />
-  <img src="https://cdn.simpleicons.org/prisma/2D3748" height="56" alt="prisma logo" />
-  <img src="https://cdn.simpleicons.org/sass/CC6699" height="56" alt="sass logo" />
-  <img src="https://cdn.simpleicons.org/typescript/3178C6" height="56" alt="typescript logo" />
-  <img src="https://cdn.simpleicons.org/vuedotjs/4FC08D" height="56" alt="vuejs logo" />
-  <img src="https://cdn.simpleicons.org/vite/646CFF" height="56" alt="vite logo" />
-  <img src="https://cdn.simpleicons.org/vercel/000000" height="56" alt="vercel logo" />
-  <img src="https://cdn.simpleicons.org/css/1572B6" height="56" alt="css logo" />
-  <img src="https://cdn.simpleicons.org/express/000000" height="56" alt="express logo" />
-  <img src="https://skillicons.dev/icons?i=cs" height="56" alt="csharp logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" height="56" alt="mysql logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="56" alt="oracle logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/svelte/svelte-original.svg" height="56" alt="svelte logo" />
-</div>
-
----
-
-## 📊 GitHub Contributions
+## 🕹️ Contribution graph
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arley-chock/arley-chock/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arley-chock/arley-chock/output/pacman-contribution-graph.svg">
-  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/arley-chock/arley-chock/output/pacman-contribution-graph.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arley-chock/arley-chock/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arley-chock/arley-chock/output/pacman-contribution-graph.svg" />
+  <img alt="Pac-Man eating my contribution graph" src="https://raw.githubusercontent.com/arley-chock/arley-chock/output/pacman-contribution-graph.svg" width="100%" />
 </picture>
 
-
----
-
-## 📈 GitHub Stats
-
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=arley-chock&locale=en&mode=weekly&theme=tokyonight&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
-  <img src="https://github-profile-trophy.vercel.app?username=arley-chock&theme=tokyonight&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" height="150" alt="trophy graph"  />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=arley-chock&radius=16&theme=react&area=true&order=5" height="300" alt="activity-graph graph"  />
-</div>
 
+<img src="assets/footer.svg" width="100%" alt="Thanks for stopping by!" />
 
----
+<img src="https://komarev.com/ghpvc/?username=arley-chock&label=profile%20views&color=A78BFA&style=flat-square" alt="Profile views" />
 
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=arley-chock.arley-chock&" />
 </div>
